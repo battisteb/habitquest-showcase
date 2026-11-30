@@ -6,7 +6,7 @@ base: privacy-policy
 
 # HabitQuest — Politique de confidentialité
 
-*Dernière mise à jour : 15 novembre 2026*
+*Dernière mise à jour : 29 novembre 2026*
 
 HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cette politique explique quelles données l'app collecte, pourquoi, et quels choix vous avez. Contact : **batto060504@gmail.com**.
 
@@ -23,11 +23,12 @@ HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cett
 | Amis, duels, défis, notifications in-app | Fonctions sociales | Supabase |
 | Fuseau horaire (ex. Europe/Paris) et langue de l'app | Compter les séries et limites quotidiennes selon votre jour local ; envoyer notifications et e-mails dans votre langue | Supabase |
 | Plateforme utilisée (web, iPhone ou Android) et date de dernière ouverture de l'app | Statistiques d'usage globales (ex. combien de joueurs sont sur Android) ; jamais montrées aux autres joueurs | Supabase |
-| Événements d'utilisation dans l'app, seulement une fois cette fonction activée : par exemple que vous avez ouvert l'écran Premium et depuis où, commencé un essai ou un achat, ou consulté un récap ; et la version d'un écran qui vous a été montrée quand nous comparons deux versions (test A/B) | Comprendre ce qui aide les joueurs et améliorer l'app ; jamais montrés aux autres joueurs, jamais vendus ni partagés | Supabase |
+| Événements d'utilisation dans l'app, seulement une fois cette fonction activée : par exemple que vous avez ouvert l'écran Premium et depuis où, commencé un essai ou un achat, ou consulté un récap ; jusqu'où vous êtes allé dans l'accueil et la visite guidée, et quand vous avez créé ou validé une quête (pas son nom) ; et la version d'un écran qui vous a été montrée quand nous comparons deux versions (test A/B) | Comprendre ce qui aide les joueurs et améliorer l'app ; jamais montrés aux autres joueurs, jamais vendus ni partagés | Supabase |
 | Jeton de notifications push | Envoyer les rappels et notifications du jeu | Supabase |
 | Réglages des notifications : heures des rappels, ton, heures calmes, notifications des amis activées ou non | Envoyer les rappels au bon moment, jamais pendant vos heures calmes | Supabase, et sur votre appareil |
 | Messages envoyés au Support, avec la version de l'app, la plateforme et la langue | Vous répondre et corriger les problèmes | Supabase |
 | Sur gethabitquest.com, seulement si vous rejoignez la liste d'attente : votre adresse e-mail, la langue du site et votre consentement | Vous envoyer un seul e-mail quand les apps seront disponibles | Supabase |
+| Votre adresse e-mail, votre pseudo, votre langue, le nom de votre première quête et si vous en avez validé une | Le lendemain de l'inscription, si vous n'avez encore validé aucune quête et ne pouvez pas recevoir de notifications sur téléphone : un e-mail pour dire que votre première quête vous attend. Envoyé une seule fois ; chacun de ces e-mails contient un lien de désinscription en un clic | Supabase, Resend |
 | Historique d'achats et statut d'abonnement | Débloquer Premium | RevenueCat, Apple / Google |
 | Identifiant publicitaire (IDFA / identifiant Android) — **uniquement si vous autorisez le suivi** | Afficher des publicités aux utilisateurs gratuits | Google AdMob |
 
@@ -49,7 +50,7 @@ L'app n'affiche ni bannière ni publicité plein écran imposée. Les utilisateu
 - **Google AdMob** — publicité ([confidentialité](https://policies.google.com/privacy))
 - **Sentry** — rapports d'erreurs et de plantages, hébergés dans l'Union européenne ([confidentialité](https://sentry.io/privacy/))
 - **Expo** — envoi des notifications push et hébergement du site ([confidentialité](https://expo.dev/privacy))
-- **Resend** — e-mails du compte, comme la réinitialisation du mot de passe ([confidentialité](https://resend.com/legal/privacy-policy))
+- **Resend** — e-mails du compte, comme la réinitialisation du mot de passe, et l'e-mail unique de la première quête ([confidentialité](https://resend.com/legal/privacy-policy))
 - **Apple / Google** — paiements via l'App Store et Google Play
 - **Google** — connexion, uniquement si vous choisissez « Continuer avec Google » ([confidentialité](https://policies.google.com/privacy))
 
