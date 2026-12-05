@@ -6,7 +6,7 @@ base: privacy-policy
 
 # HabitQuest — Politique de confidentialité
 
-*Dernière mise à jour : 29 novembre 2026*
+*Dernière mise à jour : 4 décembre 2026*
 
 HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cette politique explique quelles données l'app collecte, pourquoi, et quels choix vous avez. Contact : **batto060504@gmail.com**.
 
@@ -15,10 +15,12 @@ HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cett
 | Donnée | Finalité | Stockage |
 |---|---|---|
 | Adresse e-mail et mot de passe (haché) | Créer et sécuriser votre compte | Supabase (authentification) |
+| Si vous choisissez « Se connecter avec Apple » (iOS) : l'adresse e-mail (ou l'adresse relais privée d'Apple si vous masquez la vôtre) et le nom transmis par Apple | Créer votre compte et vous connecter (nous gardons l'e-mail ; l'app n'utilise pas votre nom Apple) | Supabase (authentification) |
 | Si vous choisissez « Continuer avec Google » : l'adresse e-mail, le nom et le lien de photo de profil transmis par Google | Créer votre compte et vous connecter (nous gardons l'e-mail ; l'app n'utilise ni votre nom ni votre photo Google) | Supabase (authentification) |
 | Pseudo, couleurs de l'avatar, niveau, XP, or, objets équipés | Faire fonctionner le jeu et montrer votre héros à vos amis | Supabase |
 | Habitudes, validations, séries, notes facultatives | Suivi des habitudes | Supabase, et en cache sur votre appareil |
 | Votre humeur du jour (1 à 5), seulement si vous la notez | Vous montrer, dans vos propres stats, quelles habitudes vont avec une meilleure humeur ; jamais partagée ni montrée à quelqu'un d'autre | Supabase |
+| Seulement si vous reliez une quête à Apple Santé ou à Health Connect (iPhone, Android) : la mesure à laquelle la quête est reliée (pas, sommeil, minutes d'exercice ou eau) | Valider la quête toute seule quand l'objectif est atteint | Supabase (le lien seulement ; vos données de santé restent sur votre téléphone, voir plus bas) |
 | Seulement si vous utilisez Pip, le coach IA (Premium) : le nom de vos quêtes, leurs jours, leurs raisons, leurs moments et versions mini, les jours où vous les avez faites sur les 4 dernières semaines, vos séries, votre humeur et vos notes des 14 derniers jours, et ce que vous écrivez à Pip | Rédiger les conseils de Pip, quand vous ouvrez une de ses cartes ou lui écrivez | Envoyé à Anthropic pour rédiger la réponse ; les réponses et votre conversation restent sur votre appareil ; le nombre de demandes par jour est compté sur Supabase |
 | Amis, duels, défis, notifications in-app | Fonctions sociales | Supabase |
 | Fuseau horaire (ex. Europe/Paris) et langue de l'app | Compter les séries et limites quotidiennes selon votre jour local ; envoyer notifications et e-mails dans votre langue | Supabase |
@@ -38,6 +40,14 @@ Quand l'app ou le site rencontre une erreur, un rapport technique est envoyé à
 
 Pip est une intelligence artificielle. Quand vous ouvrez une de ses cartes ou lui écrivez, et seulement après votre accord dans l'app, les données listées ci-dessus sont envoyées à Anthropic, qui rédige sa réponse avec son modèle Claude. Votre adresse e-mail et votre pseudo ne sont pas envoyés. Anthropic agit comme notre sous-traitant : il n'utilise ces données que pour répondre et, selon ses conditions commerciales, ne s'en sert pas pour entraîner ses modèles ([confidentialité](https://www.anthropic.com/legal/privacy)). Anthropic est établi aux États-Unis ; le transfert est encadré par ses conditions de traitement des données, qui incluent les clauses contractuelles types de la Commission européenne. Pip ne fait que proposer : une modification de vos quêtes n'est faite que si vous la touchez. Ses réponses peuvent être fausses et ne sont pas un avis médical. Vous pouvez retirer votre accord à tout moment depuis la page de Pip ; plus rien n'est alors envoyé à Anthropic.
 
+### Apple Santé et Health Connect
+
+Sur iPhone et Android, vous pouvez relier une quête à Apple Santé (HealthKit) ou à Health Connect pour qu'elle se coche toute seule, par exemple « Marcher 8 000 pas ». L'app vous demande alors votre autorisation et lit seulement les quatre mesures utiles : pas, sommeil, minutes d'exercice et eau. Elle n'écrit jamais rien dans Apple Santé ni dans Health Connect, et ne lit rien en arrière-plan.
+
+Ces valeurs sont lues et comparées à votre objectif **uniquement sur votre téléphone**. Elles restent sur votre appareil pour la journée en cours, puis sont remplacées. Elles ne sont jamais envoyées à nos serveurs ni à un tiers (ni à Pip, ni à Anthropic, ni à Sentry, ni à la publicité ou à des outils de mesure), jamais utilisées pour la publicité ou le marketing, et jamais vendues. Seules deux choses arrivent sur nos serveurs : la mesure à laquelle une quête est reliée et, quand l'objectif est atteint, le fait que la quête est faite, exactement comme quand vous la cochez à la main.
+
+Vous pouvez délier une quête à tout moment (Réglages → Santé, ou le menu de la quête) et retirer l'accès dans l'app Santé (Partage → Apps) ou dans Health Connect. L'utilisation des informations reçues de Health Connect respecte la politique d'autorisations de Health Connect, y compris les exigences d'usage limité (Limited Use).
+
 ## 2. Publicité et suivi
 
 L'app n'affiche ni bannière ni publicité plein écran imposée. Les utilisateurs gratuits peuvent choisir de regarder une publicité récompensée fournie par Google AdMob, par exemple pour gagner un gel de série : aucune publicité ne se lance sans que vous la demandiez. Les publicités récompensées ne sont pour l'instant disponibles que sur Android. Si elles arrivent sur iOS, l'app demandera votre autorisation (App Tracking Transparency) avant toute publicité personnalisée ; en cas de refus, seules des publicités non personnalisées seront demandées. Les utilisateurs Premium ne voient aucune publicité. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
@@ -52,6 +62,7 @@ L'app n'affiche ni bannière ni publicité plein écran imposée. Les utilisateu
 - **Expo** — envoi des notifications push et hébergement du site ([confidentialité](https://expo.dev/privacy))
 - **Resend** — e-mails du compte, comme la réinitialisation du mot de passe, et l'e-mail unique de la première quête ([confidentialité](https://resend.com/legal/privacy-policy))
 - **Apple / Google** — paiements via l'App Store et Google Play
+- **Apple** — connexion, uniquement si vous choisissez « Se connecter avec Apple » ([confidentialité](https://www.apple.com/legal/privacy/))
 - **Google** — connexion, uniquement si vous choisissez « Continuer avec Google » ([confidentialité](https://policies.google.com/privacy))
 
 ## 4. Qui voit vos données
