@@ -1,16 +1,16 @@
 ---
-title: 이용약관 — HabitQuest
+title: 이용약관 — KotoQuest
 lang: ko
 base: terms
 ---
 
-# HabitQuest — 이용약관
+# KotoQuest — 이용약관
 
 *최종 수정일: 2026년 10월 4일*
 
 *이 한국어판은 [영어판](terms)의 번역입니다. 내용이 다를 경우 영어판이 우선합니다.*
 
-이 약관은 **Battiste Boungo**(이하 "운영자")가 제공하는 HabitQuest 앱과 웹사이트에 적용됩니다. 계정을 만들면 이 약관에 동의한 것으로 봅니다. App Store에서는 Apple의 [표준 최종 사용자 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)도 적용됩니다.
+이 약관은 **Battiste Boungo**(이하 "운영자")가 제공하는 KotoQuest 앱과 웹사이트에 적용됩니다. 계정을 만들면 이 약관에 동의한 것으로 봅니다. App Store에서는 Apple의 [표준 최종 사용자 사용권 계약](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/)도 적용됩니다.
 
 ## 1. 계정
 
@@ -22,7 +22,7 @@ base: terms
 
 ## 3. 프리미엄(구독)
 
-HabitQuest 프리미엄은 App Store 또는 Google Play를 통해, 구매 전에 표시되는 가격으로 판매되는 자동 갱신 구독입니다(1회 결제 평생 플랜도 있습니다). 결제는 Apple 또는 Google 계정으로 청구됩니다. 현재 기간이 끝나기 24시간 전까지 App Store 또는 Google Play 계정 설정에서 해지하지 않으면 자동으로 갱신됩니다. 앱을 삭제해도 구독은 해지되지 않습니다. 환불은 Apple 또는 Google의 정책을 따릅니다.
+KotoQuest 프리미엄은 App Store 또는 Google Play를 통해, 구매 전에 표시되는 가격으로 판매되는 자동 갱신 구독입니다(1회 결제 평생 플랜도 있습니다). 결제는 Apple 또는 Google 계정으로 청구됩니다. 현재 기간이 끝나기 24시간 전까지 App Store 또는 Google Play 계정 설정에서 해지하지 않으면 자동으로 갱신됩니다. 앱을 삭제해도 구독은 해지되지 않습니다. 환불은 Apple 또는 Google의 정책을 따릅니다.
 
 ## 4. 가상 아이템
 
@@ -30,7 +30,7 @@ XP, 골드, 아이템, 테마는 게임의 일부입니다. 금전적 가치가 
 
 ## 5. 서비스
 
-운영자는 HabitQuest를 이용 가능하게 유지하고 데이터를 안전하게 지키기 위해 노력하지만, 앱은 "있는 그대로" 제공되며 서비스가 중단되지 않는다고 보장하지 않습니다. 법이 허용하는 범위에서 운영자는 간접적인 손해나 게임 진행 상황의 손실에 책임을 지지 않습니다. HabitQuest는 동기 부여를 돕는 도구이며, 의료, 건강, 전문적인 조언을 제공하지 않습니다.
+운영자는 KotoQuest를 이용 가능하게 유지하고 데이터를 안전하게 지키기 위해 노력하지만, 앱은 "있는 그대로" 제공되며 서비스가 중단되지 않는다고 보장하지 않습니다. 법이 허용하는 범위에서 운영자는 간접적인 손해나 게임 진행 상황의 손실에 책임을 지지 않습니다. KotoQuest는 동기 부여를 돕는 도구이며, 의료, 건강, 전문적인 조언을 제공하지 않습니다.
 
 ## 6. 개인정보
 

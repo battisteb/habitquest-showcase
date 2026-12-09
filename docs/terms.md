@@ -1,14 +1,14 @@
 ---
-title: Terms of Use — HabitQuest
+title: Terms of Use — KotoQuest
 lang: en
 base: terms
 ---
 
-# HabitQuest — Terms of Use
+# KotoQuest — Terms of Use
 
 *Last updated: October 4, 2026*
 
-These terms apply to the HabitQuest app and website, published by **Battiste Boungo** ("we"). By creating an account you accept them. On the App Store, Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
+These terms apply to the KotoQuest app (formerly HabitQuest) and website, published by **Battiste Boungo** ("we"). By creating an account you accept them. On the App Store, Apple's [Standard End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/) also applies.
 
 ## 1. Your account
 
@@ -20,7 +20,7 @@ Do not cheat (bots, automated completions, exploiting bugs), harass other player
 
 ## 3. Premium subscription
 
-HabitQuest Premium is an auto-renewing subscription sold through the App Store or Google Play at the price shown before purchase. Payment is charged to your Apple or Google account; the subscription renews automatically unless cancelled at least 24 hours before the end of the current period, in your App Store or Google Play account settings. Deleting the app does not cancel it. Refunds follow Apple's or Google's policies.
+KotoQuest Premium is an auto-renewing subscription sold through the App Store or Google Play at the price shown before purchase. Payment is charged to your Apple or Google account; the subscription renews automatically unless cancelled at least 24 hours before the end of the current period, in your App Store or Google Play account settings. Deleting the app does not cancel it. Refunds follow Apple's or Google's policies.
 
 ## 4. Virtual items
 
@@ -28,7 +28,7 @@ XP, gold, items and themes are part of the game: they have no monetary value, ca
 
 ## 5. The service
 
-We work to keep HabitQuest available and your data safe, but the app is provided "as is", without warranty of uninterrupted service. To the extent permitted by law, we are not liable for indirect damages or loss of game progress. HabitQuest is a motivation tool and gives no medical, health or professional advice.
+We work to keep KotoQuest available and your data safe, but the app is provided "as is", without warranty of uninterrupted service. To the extent permitted by law, we are not liable for indirect damages or loss of game progress. KotoQuest is a motivation tool and gives no medical, health or professional advice.
 
 ## 6. Privacy
 

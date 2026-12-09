@@ -1,10 +1,10 @@
 ---
-title: Support — HabitQuest
+title: Support — KotoQuest
 lang: en
 base: support
 ---
 
-# HabitQuest — Support
+# KotoQuest — Support
 
 ## Contact us
 

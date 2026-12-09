@@ -1,10 +1,10 @@
 ---
-title: Aide — HabitQuest
+title: Aide — KotoQuest
 lang: fr
 base: support
 ---
 
-# HabitQuest — Aide
+# KotoQuest — Aide
 
 ## Nous contacter
 

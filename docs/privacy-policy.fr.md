@@ -1,14 +1,14 @@
 ---
-title: Politique de confidentialité — HabitQuest
+title: Politique de confidentialité — KotoQuest
 lang: fr
 base: privacy-policy
 ---
 
-# HabitQuest — Politique de confidentialité
+# KotoQuest — Politique de confidentialité
 
 *Dernière mise à jour : 4 décembre 2026*
 
-HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cette politique explique quelles données l'app collecte, pourquoi, et quels choix vous avez. Contact : **batto060504@gmail.com**.
+KotoQuest, anciennement HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cette politique explique quelles données l'app collecte, pourquoi, et quels choix vous avez. Contact : **batto060504@gmail.com**.
 
 ## 1. Données collectées
 
@@ -79,7 +79,7 @@ Conformément au RGPD, vous pouvez accéder à vos données, les rectifier, les 
 
 ## 7. Enfants
 
-HabitQuest ne s'adresse pas aux enfants de moins de 13 ans (moins de 14 ans en Corée du Sud, comme le fixe sa loi sur les données personnelles) et nous ne collectons pas sciemment leurs données.
+KotoQuest ne s'adresse pas aux enfants de moins de 13 ans (moins de 14 ans en Corée du Sud, comme le fixe sa loi sur les données personnelles) et nous ne collectons pas sciemment leurs données.
 
 ## 8. Modifications
 

@@ -1,10 +1,10 @@
 ---
-title: 고객 지원 — HabitQuest
+title: 고객 지원 — KotoQuest
 lang: ko
 base: support
 ---
 
-# HabitQuest — 고객 지원
+# KotoQuest — 고객 지원
 
 ## 문의하기
 

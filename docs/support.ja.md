@@ -1,10 +1,10 @@
 ---
-title: サポート — HabitQuest
+title: サポート — KotoQuest
 lang: ja
 base: support
 ---
 
-# HabitQuest — サポート
+# KotoQuest — サポート
 
 ## お問い合わせ
 
