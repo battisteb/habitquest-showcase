@@ -15,3 +15,4 @@ exclude:
   - web-testing.md
   - ux-review.md
   - ops/
+  - specs/voyage.md

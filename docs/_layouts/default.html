@@ -20,7 +20,7 @@
 </head>
 <body>
 <header class="top"><div class="wrap">
-  <a class="brand pixel" href="{{ home | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="">HabitQuest</a>
+  <a class="brand pixel" href="{{ home | relative_url }}"><img src="{{ '/assets/icon.png' | relative_url }}" alt="">KotoQuest</a>
   <nav class="nav">
     <a href="{{ '/support' | append: sfx | relative_url }}">{{ t_support }}</a>
     {% if page.base %}{% if l != 'en' %}<a class="lang" href="{{ '/' | append: page.base | relative_url }}" hreflang="en">EN</a>{% endif %}{% if l != 'fr' %}<a class="lang" href="{{ '/' | append: page.base | append: '.fr' | relative_url }}" hreflang="fr">FR</a>{% endif %}{% if l != 'ja' %}<a class="lang" href="{{ '/' | append: page.base | append: '.ja' | relative_url }}" hreflang="ja">JA</a>{% endif %}{% if l != 'ko' %}<a class="lang" href="{{ '/' | append: page.base | append: '.ko' | relative_url }}" hreflang="ko">KO</a>{% endif %}{% endif %}
@@ -36,7 +36,7 @@
     <a href="{{ '/terms' | append: sfx | relative_url }}">{{ t_terms }}</a>
     <a href="mailto:habitquest.application@gmail.com">Contact</a>
   </nav>
-  <span>© 2026 HabitQuest</span>
+  <span>© 2026 KotoQuest</span>
 </div></footer>
 </body>
 </html>
