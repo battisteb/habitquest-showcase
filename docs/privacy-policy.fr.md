@@ -29,7 +29,7 @@ HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cett
 | Jeton de notifications push | Envoyer les rappels et notifications du jeu | Supabase |
 | Réglages des notifications : heures des rappels, ton, heures calmes, notifications des amis activées ou non | Envoyer les rappels au bon moment, jamais pendant vos heures calmes | Supabase, et sur votre appareil |
 | Messages envoyés au Support, avec la version de l'app, la plateforme et la langue | Vous répondre et corriger les problèmes | Supabase |
-| Sur gethabitquest.com, seulement si vous rejoignez la liste d'attente : votre adresse e-mail, la langue du site et votre consentement | Vous envoyer un seul e-mail quand les apps seront disponibles | Supabase |
+| Sur kotoquest.com, seulement si vous rejoignez la liste d'attente : votre adresse e-mail, la langue du site et votre consentement | Vous envoyer un seul e-mail quand les apps seront disponibles | Supabase |
 | Votre adresse e-mail, votre pseudo, votre langue, le nom de votre première quête et si vous en avez validé une | Le lendemain de l'inscription, si vous n'avez encore validé aucune quête et ne pouvez pas recevoir de notifications sur téléphone : un e-mail pour dire que votre première quête vous attend. Envoyé une seule fois ; chacun de ces e-mails contient un lien de désinscription en un clic | Supabase, Resend |
 | Historique d'achats et statut d'abonnement | Débloquer Premium | RevenueCat, Apple / Google |
 | Identifiant publicitaire (IDFA / identifiant Android) — **uniquement si vous autorisez le suivi** | Afficher des publicités aux utilisateurs gratuits | Google AdMob |

@@ -29,7 +29,7 @@ HabitQuest ("the app") is published by **Battiste Boungo** ("we"). This policy e
 | Push notification token | Send reminders and game notifications | Supabase |
 | Notification settings: reminder times, tone, quiet hours, friends' notifications on or off | Send reminders at the right time, never during your quiet hours | Supabase, and on your device |
 | Messages you send to Support, with the app version, platform and language | Answer you and fix problems | Supabase |
-| On gethabitquest.com, only if you join the waitlist: your email address, the site language and your consent | Send you one e-mail when the apps are available | Supabase |
+| On kotoquest.com, only if you join the waitlist: your email address, the site language and your consent | Send you one e-mail when the apps are available | Supabase |
 | Your email address, username, language, the name of your first quest, and whether you completed one | The day after sign-up, if you have not completed a quest yet and cannot get phone notifications: one e-mail saying your first quest is waiting. Sent once; every such e-mail has a one-click unsubscribe link | Supabase, Resend |
 | Purchase history and subscription status | Unlock Premium | RevenueCat, Apple / Google |
 | Advertising identifier (IDFA / Android advertising ID) — **only if you allow tracking** | Show ads to free users | Google AdMob |
