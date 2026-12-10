@@ -9,7 +9,7 @@
     ios: 'https://apps.apple.com/app/id6820433050?ct=' + slug + '&mt=8',
     android: 'https://play.google.com/store/apps/details?id=com.battiste.habitquest&referrer='
       + encodeURIComponent('utm_source=' + slug + '&utm_medium=social&utm_campaign=go'),
-    other: '/?utm_source=' + slug + '&utm_medium=social&utm_campaign=go',
+    other: (slug.endsWith('-ja') ? '/ja/' : '/') + '?utm_source=' + slug + '&utm_medium=social&utm_campaign=go',
   };
   const target = stores[platform];
   const link = document.getElementById('go-link');
