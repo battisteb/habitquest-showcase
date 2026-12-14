@@ -1,0 +1,281 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>KotoQuest — Convierte tus hábitos en un RPG</title>
+<meta name="description" content="Un habit tracker en pixel art: completa tus misiones del día, mantén tus rachas, haz crecer a tu héroe y reta a tus amigos. En iPhone y Android.">
+<meta property="og:title" content="KotoQuest — Convierte tus hábitos en un RPG">
+<meta property="og:description" content="Un habit tracker en pixel art: completa tus misiones del día, mantén tus rachas, haz crecer a tu héroe y reta a tus amigos. En iPhone y Android.">
+<meta property="og:image" content="https://kotoquest.com/assets/og-image.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://kotoquest.com/es/">
+<link rel="canonical" href="https://kotoquest.com/es/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#232c5c">
+<link rel="icon" href="../assets/icon.png">
+<link rel="alternate" hreflang="en" href="https://kotoquest.com/"><link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"><link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"><link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"><link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"><link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"><link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"><link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"><link rel="alternate" hreflang="x-default" href="https://kotoquest.com/">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Jersey+10&family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/v2/site-v2.css">
+<script src="../assets/v2/site-v2.js" defer></script>
+<!-- seo:start -->
+<meta name="apple-itunes-app" content="app-id=6820433050">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"KotoQuest","alternateName":"HabitQuest","headline":"KotoQuest — Convierte tus hábitos en un RPG","description":"Un habit tracker en pixel art: completa tus misiones del día, mantén tus rachas, haz crecer a tu héroe y reta a tus amigos. En iPhone y Android.","url":"https://kotoquest.com/es/","inLanguage":"es","operatingSystem":"iOS, Android, Web","applicationCategory":"LifestyleApplication","applicationSubCategory":"Habit tracker","image":"https://kotoquest.com/assets/og-image.png","installUrl":["https://apps.apple.com/app/id6820433050","https://play.google.com/store/apps/details?id=com.battiste.habitquest"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free, with an optional Premium subscription"},"publisher":{"@type":"Organization","name":"KotoQuest","url":"https://kotoquest.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"¿KotoQuest es gratis?","acceptedAnswer":{"@type":"Answer","text":"Sí. Todo el juego es gratis; Premium es una suscripción opcional que añade a Koto, tu coach de IA, quita los anuncios y añade extras. Puedes cancelarla cuando quieras en los ajustes del App Store o de Google Play."}},{"@type":"Question","name":"¿En qué dispositivos?","acceptedAnswer":{"@type":"Answer","text":"iPhone, móviles Android y cualquier navegador. Tu progreso se guarda en tu cuenta y te sigue a todas partes."}},{"@type":"Question","name":"¿En qué idiomas?","acceptedAnswer":{"@type":"Answer","text":"Inglés, francés, alemán, portugués (Brasil), japonés, coreano y chino tradicional (Taiwán). La app todavía no está en español: en un dispositivo en español, se muestra en inglés."}},{"@type":"Question","name":"¿Y mis datos?","acceptedAnswer":{"@type":"Answer","text":"Tus hábitos son privados. Ninguna herramienta de análisis, ninguna venta de datos. Lee la política de privacidad (EN) ."}},{"@type":"Question","name":"¿Cómo funciona Koto, el coach de IA?","acceptedAnswer":{"@type":"Answer","text":"Con Premium, Koto lee tus misiones, sus motivos, tu ánimo y tus notas para proponerte ajustes (pausa, versión mini, nuevos días, nuevas misiones). No cambia nada sin tu consentimiento. Para responder, estos datos se envían a nuestro proveedor de IA, Anthropic, solo después de tu consentimiento en la app, y no se usan para entrenar sus modelos. Puedes retirar tu consentimiento cuando quieras."}},{"@type":"Question","name":"Necesito ayuda","acceptedAnswer":{"@type":"Answer","text":"Escríbenos desde Ajustes → Soporte en la app, o consulta la página de ayuda (EN) ."}}]}]}</script>
+<!-- seo:end -->
+</head>
+<body>
+<header class="top">
+  <div class="wrap">
+    <a class="logo" href="#top"><img src="../assets/v2/pip.png" alt=""><span>KotoQuest</span></a>
+    <nav aria-label="Secciones"><a href="#regle">El juego</a><a href="#voyage">El Viaje</a><a href="#boss">Los jefes</a><a href="#coach">Coach IA</a><a href="#premium">Premium</a></nav>
+    <details class="langs"><summary>ES</summary><div>
+      <a href="../" hreflang="en" lang="en">English</a>
+      <a href="../fr/" hreflang="fr" lang="fr">Français</a>
+      <a href="../de/" hreflang="de" lang="de">Deutsch</a>
+      <a href="../pt/" hreflang="pt" lang="pt-BR">Português</a>
+      <a href="../ja/" hreflang="ja" lang="ja">日本語</a>
+      <a href="../ko/" hreflang="ko" lang="ko">한국어</a>
+      <a href="../zh/" hreflang="zh-Hant" lang="zh-Hant">中文</a>
+    </div></details>
+    <a class="btn" href="https://habitquest.expo.app">Jugar</a>
+  </div>
+  <div class="route" aria-hidden="true">
+    <div class="dots"></div><div class="wake" id="wake"></div>
+    <span class="stop" style="left: 3%"></span><span class="stop" style="left: 26%"></span><span class="stop" style="left: 50%"></span><span class="stop" style="left: 74%"></span><span class="stop" style="left: 97%"></span>
+    <img class="ship" id="ship" src="../assets/v2/boat.png" alt="">
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <div class="wrap inner">
+      <div class="card">
+        <h1>Tu registro de hábitos.<br><span>Tu aventura.</span></h1>
+        <p class="lead">El registro de hábitos donde cada día cumplido hace avanzar tu barco.</p>
+        <div class="ctas"><a class="store" href="https://apps.apple.com/app/id6820433050"><img src="../assets/badges/app-store-en.svg" alt="Descargar en el App Store"></a><a class="store" href="https://play.google.com/store/apps/details?id=com.battiste.habitquest"><img src="../assets/badges/google-play-en.png" alt="Disponible en Google Play"></a><a class="btn" href="https://habitquest.expo.app">Jugar en el navegador</a><small>Gratis en iPhone, Android y la web</small></div>
+      </div>
+    </div>
+  </section>
+
+  <div class="trust">
+    <ul class="wrap">
+      <li><svg viewBox="0 0 9 9" aria-hidden="true"><rect x="2" y="1" width="5" height="1" fill="#ffd25a"/><rect x="1" y="2" width="7" height="5" fill="#ffd25a"/><rect x="2" y="7" width="5" height="1" fill="#ffd25a"/><rect x="3" y="3" width="3" height="3" fill="#c08a00"/><rect x="4" y="3" width="1" height="3" fill="#ffd25a"/><rect x="2" y="2" width="1" height="1" fill="#fff4d6"/></svg><div><b>Gratis para siempre</b><span>Sin tarjeta para empezar</span></div></li>
+      <li><svg viewBox="0 0 9 9" aria-hidden="true"><rect x="0" y="1" width="9" height="6" fill="#d8dcf5"/><rect x="1" y="2" width="7" height="4" fill="#2f6fb8"/><rect x="2" y="3" width="2" height="2" fill="#2fa87a"/><rect x="5" y="4" width="2" height="1" fill="#fff4d6"/><rect x="3" y="7" width="3" height="1" fill="#d8dcf5"/><rect x="2" y="8" width="5" height="1" fill="#d8dcf5"/></svg><div><b>Juega ya</b><span>En iPhone, Android y la web</span></div></li>
+      <li><svg viewBox="0 0 9 9" aria-hidden="true"><rect x="0" y="0" width="9" height="6" fill="#fff4d6"/><rect x="1" y="6" width="2" height="2" fill="#fff4d6"/><rect x="2" y="2" width="1" height="2" fill="#232c5c"/><rect x="4" y="2" width="1" height="2" fill="#232c5c"/><rect x="6" y="2" width="1" height="2" fill="#232c5c"/></svg><div><b>En 7 idiomas</b><span>Inglés, francés, alemán, portugués, japonés, coreano, chino</span></div></li>
+      <li><svg viewBox="0 0 9 9" aria-hidden="true"><rect x="1" y="0" width="7" height="1" fill="#2fa87a"/><rect x="0" y="1" width="9" height="4" fill="#2fa87a"/><rect x="1" y="5" width="7" height="2" fill="#2fa87a"/><rect x="2" y="7" width="5" height="1" fill="#2fa87a"/><rect x="3" y="8" width="3" height="1" fill="#2fa87a"/><rect x="2" y="3" width="1" height="1" fill="#ffffff"/><rect x="3" y="4" width="1" height="1" fill="#ffffff"/><rect x="4" y="3" width="1" height="1" fill="#ffffff"/><rect x="5" y="2" width="1" height="1" fill="#ffffff"/><rect x="6" y="1" width="1" height="1" fill="#ffffff"/></svg><div><b>Tus datos son tuyos</b><span>Cuenta eliminable en cualquier momento</span></div></li>
+    </ul>
+  </div>
+
+  <section class="rules wrap" id="regle">
+    <p class="kicker">LA REGLA DEL JUEGO</p>
+    <h2>Tus hábitos reales son tus misiones</h2>
+    <div class="steps">
+      <div class="step rv">
+        <div class="phone tilt"><img class="shot" src="../assets/v2/en/today.jpg" alt="Las misiones del día: tres hábitos y una tarea con sus pasos" width="520" height="1125"></div>
+        <span class="num">1</span><h3>Elige tus hábitos</h3><p>Leer, correr, dormir antes: lo que tú quieras mantener. Y una lista de tareas para lo puntual.</p>
+      </div>
+      <div class="step rv">
+        <div class="phone tilt"><img class="shot" src="../assets/v2/en/world.jpg" alt="El mapa del mundo, medio en la niebla" width="520" height="1125" loading="lazy"></div>
+        <span class="num">2</span><h3>Complétalos, tu barco avanza</h3><p>XP, oro, rachas: cada día cumplido te acerca a la próxima isla.</p>
+      </div>
+      <div class="step rv">
+        <div class="bosscard" id="bosscard" data-unit="PV">
+          <span class="tag">JEFE DE LA SEMANA</span>
+          <span class="bname">El Gólem Dormilón</span>
+          <div class="hp"><i id="hpbar"></i></div>
+          <span class="hptext" id="hptext">147 / 147 PV</span>
+          <div class="sprite" id="bsprite"><img src="../assets/v2/boss-snooze_golem.png" alt="El Gólem Dormilón, un gólem de piedra dormido con un despertador en el pecho"><span class="dmg" id="dmg">−10</span></div>
+          <span class="hint">Cada misión completada esta semana le hace 10 de daño.</span>
+        </div>
+        <span class="num">3</span><h3>Vence tus malos hábitos</h3><p>Cada semana, uno de ellos toma forma y bloquea el camino.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pip wrap">
+    <div class="row rv">
+      <img src="../assets/v2/pip.png" alt="Koto">
+      <div class="bubble"><b>KOTO</b><p>«¡Hola, soy Koto! Cambio de color según tu día y te acompaño cada día. Los días malos, congelamos tu racha. Sin culpa.»</p></div>
+    </div>
+  </section>
+
+  <section class="coachsec" id="coach">
+    <div class="wrap">
+      <p class="kicker">NUEVO CON PREMIUM · <span class="ia">IA</span></p>
+      <h2>Koto, tu coach de IA</h2>
+      <p class="lead">Koto lee tus misiones, tu semana y tu ánimo. Cuando algo se atasca, te propone un pequeño ajuste que aplicas con un toque. Él propone, tú decides.</p>
+      <div class="figs">
+        <figure><div class="phone"><img class="shot" src="../assets/v2/en/coach-line.jpg" alt="La línea violeta de Koto en la pantalla Hoy" width="520" height="1125" loading="lazy"></div><figcaption><b>Te hace una señal</b><span>Una pequeña línea violeta, en el momento justo.</span></figcaption></figure>
+        <figure><div class="phone"><img class="shot" src="../assets/v2/en/coach-card.jpg" alt="La tarjeta de Koto: el resumen de la semana y dos ideas" width="520" height="1125" loading="lazy"></div><figcaption><b>Tu resumen del domingo</b><span>Una victoria, lo que se atasca, dos ideas.</span></figcaption></figure>
+        <figure><div class="phone"><img class="shot" src="../assets/v2/en/coach-plan.jpg" alt="Koto propone un plan de vacaciones: pausa y luego vuelta" width="520" height="1125" loading="lazy"></div><figcaption><b>¿La vida cambia?</b><span>«Me voy de vacaciones»: tus rachas te esperan.</span></figcaption></figure>
+      </div>
+      <p class="note">Koto es una IA: puede equivocarse. No se envía nada sin tu consentimiento. <a href="../privacy-policy">Privacidad (EN)</a></p>
+    </div>
+  </section>
+
+  <div class="band" id="band" aria-hidden="true">
+    <div class="sailer" id="sailer"><span class="flag">Rumbo a la siguiente isla</span><img src="../assets/v2/boat.png" alt=""></div>
+  </div>
+  <section class="world" id="voyage">
+    <div class="wrap">
+      <p class="kicker">EL VIAJE DE KOTO</p>
+      <h2>Un mundo que se descubre a tu ritmo</h2>
+      <div class="figs">
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="../assets/v2/en/island.jpg" alt="Una isla: el héroe y Koto en el camino de las etapas" width="520" height="1125" loading="lazy"></div><figcaption><b>12 islas por mundo</b><span>Cada una con sus etapas, sus habitantes y un cofre.</span></figcaption></figure>
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="../assets/v2/en/chapter.jpg" alt="Una página del libro: el héroe y Koto en la cima de una isla, al atardecer" width="520" height="1125" loading="lazy"></div><figcaption><b>El libro de tu viaje</b><span>Una página por isla alcanzada.</span></figcaption></figure>
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="../assets/v2/en/bottle.jpg" alt="Una botella en el mar y su mensaje" width="520" height="1125" loading="lazy"></div><figcaption><b>Botellas en el mar</b><span>Mensajes que cuentan la historia del mundo.</span></figcaption></figure>
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="../assets/v2/en/braise.jpg" alt="El héroe, Koto y Braise, el pequeño dragón, en su isla" width="520" height="1125" loading="lazy"></div><figcaption><b>Braise crece contigo</b><span>Del huevo a la Leyenda, al ritmo de tu racha.</span><br><span class="prem">CON PREMIUM</span></figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <div id="boss">
+    <div class="edge"></div>
+    <div class="beam"></div>
+    <section class="wood wanted">
+      <div class="wrap">
+        <p class="kicker">SE BUSCA</p>
+        <h2>Tus malos hábitos están en busca y captura</h2>
+        <p class="sub">Cada semana, uno de ellos bloquea tu camino. Véncelo y cobra la recompensa.</p>
+        <div class="posters">
+          <div class="poster rv"><span class="ph">SE BUSCA</span><span class="ps">VENCIDO O VIVO</span><span class="pf"><img src="../assets/v2/boss-doomscroll_kraken.png" alt=""></span><span class="pn">El Kraken del Scroll</span><span class="pw">por el scroll sin fin</span><span class="pb">RECOMPENSA  50 XP  25 ORO</span></div>
+          <div class="poster rv"><span class="ph">SE BUSCA</span><span class="ps">VENCIDO O VIVO</span><span class="pf"><img src="../assets/v2/boss-notif_siren.png" alt=""></span><span class="pn">La Sirena de las Notis</span><span class="pw">por cada «ding»</span><span class="pb">RECOMPENSA  50 XP  25 ORO</span></div>
+          <div class="poster rv"><span class="ph">SE BUSCA</span><span class="ps">VENCIDO O VIVO</span><span class="pf"><img src="../assets/v2/boss-later_specter.png" alt=""></span><span class="pn">El Espectro del Luego</span><span class="pw">por «lo hago mañana»</span><span class="pb">RECOMPENSA  50 XP  25 ORO</span></div>
+        </div>
+        <div class="lurk">
+          <p>Y otros tres merodean por el mapa…</p>
+          <div class="shadows">
+            <button class="shadow" type="button"><img src="../assets/v2/boss-snooze_golem.png" alt="Gólem Dormilón"><span data-name="Gólem Dormilón"></span></button>
+            <button class="shadow" type="button"><img src="../assets/v2/boss-couch_troll.png" alt="Trol del Sofá"><span data-name="Trol del Sofá"></span></button>
+            <button class="shadow" type="button"><img src="../assets/v2/boss-night_owl.png" alt="Búho Trasnochador"><span data-name="Búho Trasnochador"></span></button>
+          </div>
+        </div>
+      </div>
+    </section>
+    <div class="beam"></div>
+    <div class="edge" style="transform: scaleY(-1)"></div>
+  </div>
+
+  <section class="crew">
+    <div class="wrap head">
+      <p class="kicker">EN TRIPULACIÓN</p>
+      <h2>Sube a tu tripulación</h2>
+      <p>Solo se avanza. Juntos, se llega al fin del mundo.</p>
+    </div>
+    <div class="scene">
+      <img src="../assets/v2/crew.png" alt="Cuatro héroes en la cubierta del barco">
+      <div class="invite"><div><span class="big">+7 d</span><span>Invita a un amigo: <b>una semana de Premium gratis para cada uno</b>.</span><a class="btn" href="https://habitquest.expo.app">Invitar</a></div></div>
+    </div>
+  </section>
+
+  <section class="duel" id="duel">
+    <div class="wrap">
+      <div class="art rv"><div class="frame">
+        <img src="../assets/v2/duel.png" alt="Dos héroes en duelo">
+        <span class="lbl" style="left: 19%">TÚ · 12 d</span><span class="lbl" style="left: 58%">LEA · 9 d</span>
+        <span class="bolt" aria-hidden="true">−12</span>
+      </div></div>
+      <div class="txt rv">
+        <p class="kicker">DUELOS Y LIGAS</p>
+        <h2>Tu constancia es tu arma</h2>
+        <p>Reta a un amigo: vuestros héroes luchan por turnos, y cuanto más mantienes tus hábitos, más fuerte golpean tus ataques. Luego sube las seis ligas, de Bronce a Maestro.</p>
+        <div class="leagues" id="leagues"><span>Bronce</span><span>Plata</span><span>Oro</span><span>Platino</span><span>Diamante</span><span>Maestro</span></div>
+        <a class="btn red" href="https://habitquest.expo.app">Retar a un amigo</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="premium" id="premium">
+    <div class="stars" aria-hidden="true"></div>
+    <div class="wrap">
+      <div class="head">
+        <p class="kicker">GRATIS PARA SIEMPRE · HEROICO SI QUIERES</p>
+        <h2>Abre el cofre Premium</h2>
+        <p class="lead">Koto se convierte en tu coach de IA, y tu héroe tiene todo el estilo: el catálogo completo de la tienda, un objeto exclusivo de regalo cada mes y Braise, el dragón que crece con tu racha.</p>
+      </div>
+      <div class="vault" id="vault">
+        <div class="fan">
+          <div class="card"><img src="../assets/v2/look-b.png" alt="El héroe con cuernos de dragón y capa de sombra"><span class="r-leg">LEGENDARIO · Cuernos de dragón</span></div>
+          <div class="card"><img src="../assets/v2/look-a.png" alt="El héroe con la corona de campeones y ropas reales"><span class="r-epic">ÉPICO · Corona de campeones</span></div>
+          <div class="card"><img src="../assets/v2/look-c.png" alt="El héroe con aureola, armadura dorada y alas"><span class="r-epic">ÉPICO · Aureola sagrada</span></div>
+        </div>
+        <img class="chest" src="../assets/v2/chest.png" alt="Braise sale de un cofre abierto">
+      </div>
+      <div class="deal">
+        <div class="loot">
+          <div class="item r-ai"><i>IA</i><div><b>Koto, tu coach de IA<span class="new">NUEVO</span></b><span>Lee tu semana, detecta lo que se atasca y te propone un ajuste con un toque. Tú decides.</span></div></div>
+          <div class="item r-leg"><i>B</i><div><b>Braise</b><span>El dragón que crece con tu racha, del huevo a la Leyenda.</span></div></div>
+          <div class="item r-epic"><i>★</i><div><b>Objeto del mes</b><span>Un cosmético exclusivo de regalo cada mes.</span></div></div>
+          <div class="item r-rare"><i>♛</i><div><b>Catálogo completo</b><span>Sombreros, atuendos, objetos, decorados y temas, exclusivos incluidos.</span></div></div>
+          <div class="item r-unc"><i>✕</i><div><b>Cero anuncios</b><span>Nada entre tú y tus misiones.</span></div></div>
+          <div class="item r-unc"><i>❄</i><div><b>Congelaciones de racha</b><span>3 fichas a mitad de precio, además de la congelación de la semana.</span></div></div>
+        </div>
+        <div class="counter" id="counter" data-labels="{&quot;year&quot;:[&quot;Prueba 14 días gratis&quot;,&quot;Nada que pagar durante 14 días&quot;,&quot;Cancela cuando quieras antes del fin de la prueba&quot;],&quot;month&quot;:[&quot;Hazte Premium · 5,49 € / mes&quot;,&quot;Sin permanencia&quot;,&quot;Cancela cuando quieras&quot;],&quot;life&quot;:[&quot;Desbloquear para siempre · 64,99 €&quot;,&quot;Un solo pago&quot;,&quot;Todo Premium, para siempre&quot;]}">
+          <p class="counter-title">Elige tu plan</p>
+          <div class="plans2" role="radiogroup" aria-label="Plan Premium">
+            <label class="plan2"><input type="radio" name="plan" value="year" checked><span class="pname">Anual</span><span class="pprice">31,99 €</span><span class="pnote">2,67 € / mes</span><span class="pbadge">14 DÍAS GRATIS · −51 %</span></label>
+            <label class="plan2"><input type="radio" name="plan" value="month"><span class="pname">Mensual</span><span class="pprice">5,49 €</span><span class="pnote">al mes, sin permanencia</span></label>
+            <label class="plan2"><input type="radio" name="plan" value="life"><span class="pname">De por vida</span><span class="pprice">64,99 €</span><span class="pnote">un solo pago</span></label>
+          </div>
+          <a class="btn red go" id="gobtn" href="https://habitquest.expo.app">Prueba 14 días gratis</a>
+          <ul class="sure" id="sure"><li>Nada que pagar durante 14 días</li><li>Cancela cuando quieras antes del fin de la prueba</li></ul>
+        </div>
+      </div>
+      <p class="free">Hábitos, tareas, rachas, el Viaje, los jefes y los amigos siguen gratis, para siempre.</p>
+    </div>
+  </section>
+
+  <section class="ports" id="sortie">
+    <div class="wrap">
+      <div class="pass" id="pass">
+        <div class="map">
+          <img src="../assets/v2/escales.png" alt="La ruta de las escalas: la web, Google Play y el App Store">
+          <span class="mini"><img src="../assets/v2/boat.png" alt=""></span>
+          <span class="tag" style="left: 7%">WEB</span><span class="tag next" style="left: 42%">GOOGLE PLAY</span><span class="tag next" style="left: 76%">APP STORE</span>
+        </div>
+        <div class="body">
+          <div class="left">
+            <div class="meta"><span>TARJETA DE EMBARQUE</span><span>KOTOQUEST · MUNDO I</span></div>
+            <div class="legs">
+              <div><small>SALIDA</small><b>WEB</b></div>
+              <svg width="70" height="18" viewBox="0 0 40 10" aria-hidden="true"><path d="M0 4h4v2H0zM8 4h4v2H8zM16 4h4v2h-4zM24 4h4v2h-4zM32 2h2v6h-2zM34 3h2v4h-2zM36 4h2v2h-2z" fill="#14142a"></path></svg>
+              <div><small>ESCALAS ABIERTAS</small><b>iPHONE · ANDROID</b></div>
+            </div>
+            <span class="stamp">DISPONIBLE</span>
+            <p class="note">Disponible desde el 25 de noviembre: KotoQuest está en el App Store y Google Play. Tu cuenta web funciona en la app, con tu progreso.</p>
+          </div>
+          <div class="right launch">
+            <span class="title">¡Todos a bordo!<small>Gratis en iPhone y Android</small></span>
+            <div class="stores"><a class="store" href="https://apps.apple.com/app/id6820433050"><img src="../assets/badges/app-store-en.svg" alt="Descargar en el App Store"></a><a class="store" href="https://play.google.com/store/apps/details?id=com.battiste.habitquest"><img src="../assets/badges/google-play-en.png" alt="Disponible en Google Play"></a></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <h2>Preguntas</h2>
+      <details><summary>¿KotoQuest es gratis?</summary><p>Sí. Todo el juego es gratis; Premium es una suscripción opcional que añade a Koto, tu coach de IA, quita los anuncios y añade extras. Puedes cancelarla cuando quieras en los ajustes del App Store o de Google Play.</p></details>
+      <details><summary>¿En qué dispositivos?</summary><p>iPhone, móviles Android y cualquier navegador. Tu progreso se guarda en tu cuenta y te sigue a todas partes.</p></details>
+      <details><summary>¿En qué idiomas?</summary><p>Inglés, francés, alemán, portugués (Brasil), japonés, coreano y chino tradicional (Taiwán). La app todavía no está en español: en un dispositivo en español, se muestra en inglés.</p></details>
+      <details><summary>¿Y mis datos?</summary><p>Tus hábitos son privados. Ninguna herramienta de análisis, ninguna venta de datos. Lee la <a href="../privacy-policy">política de privacidad (EN)</a>.</p></details>
+      <details><summary>¿Cómo funciona Koto, el coach de IA?</summary><p>Con Premium, Koto lee tus misiones, sus motivos, tu ánimo y tus notas para proponerte ajustes (pausa, versión mini, nuevos días, nuevas misiones). No cambia nada sin tu consentimiento. Para responder, estos datos se envían a nuestro proveedor de IA, Anthropic, solo después de tu consentimiento en la app, y no se usan para entrenar sus modelos. Puedes retirar tu consentimiento cuando quieras.</p></details>
+      <details><summary>Necesito ayuda</summary><p>Escríbenos desde Ajustes → Soporte en la app, o consulta la <a href="../support">página de ayuda (EN)</a>.</p></details>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <img src="../assets/v2/pip.png" alt="">
+    <a href="#faq">Preguntas</a><a href="../support">Ayuda</a><a href="../privacy-policy">Privacidad</a><a href="../terms">Términos de uso</a><a href="mailto:habitquest.application@gmail.com">Contacto</a>
+    <a href="https://www.instagram.com/habitquest.application/">Instagram</a>
+    <a href="https://www.tiktok.com/@habitquest.en">TikTok</a>
+    <a href="https://www.youtube.com/@habitquest.en.application">YouTube</a>
+    <span>© 2026 KotoQuest. Hecho con ⚔️ y pixel art.</span>
+  </div>
+</footer>
+</body>
+</html>

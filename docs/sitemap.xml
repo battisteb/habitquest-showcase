@@ -4,6 +4,9 @@
     <loc>https://kotoquest.com/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
@@ -13,6 +16,45 @@
     <loc>https://kotoquest.com/fr/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotoquest.com/"/>
+  </url>
+  <url>
+    <loc>https://kotoquest.com/de/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotoquest.com/"/>
+  </url>
+  <url>
+    <loc>https://kotoquest.com/pt/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
+    <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://kotoquest.com/"/>
+  </url>
+  <url>
+    <loc>https://kotoquest.com/es/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
@@ -22,6 +64,9 @@
     <loc>https://kotoquest.com/ja/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
@@ -31,6 +76,9 @@
     <loc>https://kotoquest.com/ko/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
@@ -40,11 +88,17 @@
     <loc>https://kotoquest.com/zh/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://kotoquest.com/"/>
     <xhtml:link rel="alternate" hreflang="fr" href="https://kotoquest.com/fr/"/>
+    <xhtml:link rel="alternate" hreflang="de" href="https://kotoquest.com/de/"/>
+    <xhtml:link rel="alternate" hreflang="pt" href="https://kotoquest.com/pt/"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://kotoquest.com/es/"/>
     <xhtml:link rel="alternate" hreflang="ja" href="https://kotoquest.com/ja/"/>
     <xhtml:link rel="alternate" hreflang="ko" href="https://kotoquest.com/ko/"/>
     <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://kotoquest.com/zh/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://kotoquest.com/"/>
   </url>
+  <url><loc>https://kotoquest.com/adhd-habit-tracker/</loc></url>
+  <url><loc>https://kotoquest.com/habit-tracker-game/</loc></url>
+  <url><loc>https://kotoquest.com/habitica-alternative/</loc></url>
   <url><loc>https://kotoquest.com/privacy-policy</loc></url>
   <url><loc>https://kotoquest.com/privacy-policy.fr</loc></url>
   <url><loc>https://kotoquest.com/privacy-policy.ja</loc></url>
