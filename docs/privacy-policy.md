@@ -6,7 +6,7 @@ base: privacy-policy
 
 # KotoQuest — Privacy Policy
 
-*Last updated: December 4, 2026*
+*Last updated: December 18, 2026*
 
 KotoQuest, formerly HabitQuest ("the app") is published by **Battiste Boungo** ("we"). This policy explains what data the app collects, why, and the choices you have. Contact: **batto060504@gmail.com**.
 
@@ -25,14 +25,15 @@ KotoQuest, formerly HabitQuest ("the app") is published by **Battiste Boungo** (
 | Friends, duels, challenges, in-app notifications | Social features | Supabase |
 | Time zone (e.g. Europe/Paris) and app language | Count streaks and daily limits on your local day; send notifications and e-mails in your language | Supabase |
 | Platform you last used (web, iPhone or Android) and when you last opened the app | Aggregate usage statistics (e.g. how many players use Android); never shown to other players | Supabase |
-| In-app activity events, only once we turn this feature on: for example that you opened the Premium screen and from where, started a trial or a purchase, or viewed a recap; how far you went through the welcome screens and the guided tour, and when you created or validated a quest (not its name); and which version of a screen you saw when we compare two versions (A/B test) | Understand what helps players and improve the app; never shown to other players, never sold or shared | Supabase |
+| In-app activity events, only once we turn this feature on: for example that you opened the Premium screen and from where, started a trial or a purchase, or viewed a recap; how far you went through the welcome screens and the guided tour, your optional answer to "How did you hear about us?", and when you created or validated a quest (not its name); and which version of a screen you saw when we compare two versions (A/B test) | Understand what helps players and improve the app; never shown to other players, never sold or shared | Supabase |
 | Push notification token | Send reminders and game notifications | Supabase |
-| Notification settings: reminder times, tone, quiet hours, friends' notifications on or off | Send reminders at the right time, never during your quiet hours | Supabase, and on your device |
-| Messages you send to Support, with the app version, platform and language | Answer you and fix problems | Supabase |
+| Notification settings: reminder times, tone, quiet hours, friends' notifications on or off, "Offers and promotions" notifications (off until you turn them on) | Send reminders at the right time, never during your quiet hours | Supabase, and on your device |
+| Messages you send to Support, with the app version, platform and language; if you report a player, their ID and username | Answer you, fix problems and moderate public usernames and profiles | Supabase |
+| The players you blocked | Stop showing them to you (friends, leaderboard, search) and prevent friend requests between you; only you see this list | Supabase |
 | On kotoquest.com, only if you join the waitlist: your email address, the site language and your consent | Send you one e-mail when the apps are available | Supabase |
-| Your email address, username, language, the name of your first quest, and whether you completed one | The day after sign-up, if you have not completed a quest yet and cannot get phone notifications: one e-mail saying your first quest is waiting. Sent once; every such e-mail has a one-click unsubscribe link | Supabase, Resend |
+| Your email address, username, language, the name of your first quest, and whether you completed one | The day after sign-up, if you have not completed a quest yet and cannot get phone notifications: one e-mail saying your first quest is waiting. Sent once, with no ads and no Premium offer; every such e-mail has a one-click unsubscribe link, and you can turn them off in Settings → E-mails | Supabase, Resend |
 | Purchase history and subscription status | Unlock Premium | RevenueCat, Apple / Google |
-| Advertising identifier (IDFA / Android advertising ID) — **only if you allow tracking** | Show ads to free users | Google AdMob |
+| Advertising identifier (IDFA / Android advertising ID) — **only if you agree** (Google's consent form on Android in the European Economic Area, the UK and Switzerland; App Tracking Transparency on iOS) | Show ads to free users | Google AdMob |
 
 When the app or the website hits an error, a technical report is sent to Sentry so we can fix it: the error and where it happened in the code, the app version, the device or browser model and the operating system. These reports contain no name, e-mail, habits or messages (personal data collection is turned off). We do not use third-party analytics SDKs (the activity events above stay on our own servers), and we do not sell your data.
 
@@ -50,9 +51,19 @@ You can unlink a quest at any time (Settings → Health, or the quest's menu) an
 
 ## 2. Advertising and tracking
 
-The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. Rewarded ads are currently available on Android only. If they come to iOS, the app will ask your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
+The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. Rewarded ads are currently available on Android only. In the European Economic Area, the UK and Switzerland, the app shows Google's consent form (a certified consent management platform) before the first ad: ads are personalized only if you agree, otherwise only non-personalized ads are requested. You can change your choice at any time in Settings → Subscription → Ad privacy. If they come to iOS, the app will ask your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
 
-## 3. Third-party processors
+## 3. Legal bases
+
+- **Performance of the contract** (the Terms of Use): account, sign-in, the game, habits, social features, game notifications, Support, purchases and Premium, Koto when you use it.
+- **Legitimate interest**: error reports (Sentry), usage statistics and in-app events, moderation (reports, blocks), security and anti-cheat, the single first-quest e-mail (you can object at any time: the link in the e-mail or Settings → E-mails).
+- **Consent**: personalized ads, "Offers and promotions" notifications, the website waitlist, Apple Health and Health Connect, sending your data to Anthropic for Koto. You can withdraw each consent at any time in the app or by writing to us.
+
+## 4. Transfers outside the European Union
+
+Some processors are based in, or may process data in, the United States: Supabase (a US company), Anthropic, RevenueCat, Expo, Resend, Google (AdMob, sign-in) and Apple. These transfers rely on the EU–US Data Privacy Framework when the provider is certified, and otherwise on the European Commission's Standard Contractual Clauses included in their data processing terms. Sentry's error reports are hosted in the European Union.
+
+## 5. Third-party processors
 
 - **Supabase** — database, authentication and server functions ([privacy](https://supabase.com/privacy))
 - **Anthropic** — Koto's answers (AI coach, Premium), only if you use it ([privacy](https://www.anthropic.com/legal/privacy))
@@ -65,22 +76,22 @@ The app shows no banners and no imposed full-screen ads. Free users can choose t
 - **Apple** — sign-in, only if you choose "Sign in with Apple" ([privacy](https://www.apple.com/legal/privacy/))
 - **Google** — sign-in, only if you choose "Continue with Google" ([privacy](https://policies.google.com/privacy))
 
-## 4. Who can see your data
+## 6. Who can see your data
 
-Other players can find you by username and see your public profile: username, avatar and equipped items, level, XP, rank, gold, best streak and sign-up date (global leaderboard, friend search). Your friends also see your duel and challenge results. Your habits, notes, time zone, subscription and Support messages are private. Your conversation with Koto is private too.
+Other players can find you by username and see your public profile: username, avatar and equipped items, level, XP, rank, gold, best streak and sign-up date (global leaderboard, friend search). Your friends also see your duel and challenge results. Your habits, notes, time zone, subscription and Support messages are private. Your conversation with Koto is private too. You can report or block a player from their public profile.
 
-## 5. Retention and deletion
+## 7. Retention and deletion
 
 We keep your data while your account exists. Koto's answers and your conversation with him are kept on your device and erased when you sign out; Anthropic keeps what it receives only for the limited time set by its terms. Waitlist addresses are used once, for the launch e-mail, then deleted; you can ask us to remove yours earlier at any time. You can delete your account at any time from **Settings → Delete my account**: your account and all associated data are permanently erased from our servers. An active subscription must be cancelled separately in your App Store or Google Play settings.
 
-## 6. Your rights
+## 8. Your rights
 
 Under the GDPR and similar laws, you can access, correct, export or delete your data, and object to its processing. Contact us at **batto060504@gmail.com**. You may also lodge a complaint with your data protection authority (in France: the CNIL).
 
-## 7. Children
+## 9. Children
 
 KotoQuest is not directed at children under 13 (under 14 in South Korea, where the Personal Information Protection Act sets that age) and we do not knowingly collect their data.
 
-## 8. Changes
+## 10. Changes
 
 We will update this page if the policy changes and change the "Last updated" date above.
