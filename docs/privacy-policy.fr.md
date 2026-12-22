@@ -6,7 +6,7 @@ base: privacy-policy
 
 # KotoQuest — Politique de confidentialité
 
-*Dernière mise à jour : 18 décembre 2026*
+*Dernière mise à jour : 22 décembre 2026*
 
 KotoQuest, anciennement HabitQuest (« l'app ») est éditée par **Battiste Boungo** (« nous »). Cette politique explique quelles données l'app collecte, pourquoi, et quels choix vous avez. Contact : **batto060504@gmail.com**.
 
@@ -51,7 +51,7 @@ Vous pouvez délier une quête à tout moment (Réglages → Santé, ou le menu 
 
 ## 2. Publicité et suivi
 
-L'app n'affiche ni bannière ni publicité plein écran imposée. Les utilisateurs gratuits peuvent choisir de regarder une publicité récompensée fournie par Google AdMob, par exemple pour gagner un gel de série : aucune publicité ne se lance sans que vous la demandiez. Les publicités récompensées ne sont pour l'instant disponibles que sur Android. Dans l'Espace économique européen, au Royaume-Uni et en Suisse, l'app affiche avant la première publicité le formulaire de consentement de Google (plateforme de gestion du consentement certifiée) : les publicités ne sont personnalisées que si vous l'acceptez, sinon seules des publicités non personnalisées sont demandées. Vous pouvez changer d'avis à tout moment dans Réglages → Abonnement → Confidentialité des pubs. Si elles arrivent sur iOS, l'app demandera votre autorisation (App Tracking Transparency) avant toute publicité personnalisée ; en cas de refus, seules des publicités non personnalisées seront demandées. Les utilisateurs Premium ne voient aucune publicité. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
+L'app n'affiche ni bannière ni publicité plein écran imposée. Les utilisateurs gratuits peuvent choisir de regarder une publicité récompensée fournie par Google AdMob, par exemple pour gagner un gel de série : aucune publicité ne se lance sans que vous la demandiez. Sur Android, dans l'Espace économique européen, au Royaume-Uni et en Suisse, l'app affiche avant la première publicité le formulaire de consentement de Google (plateforme de gestion du consentement certifiée) : les publicités ne sont personnalisées que si vous l'acceptez, sinon seules des publicités non personnalisées sont demandées. Vous pouvez changer d'avis à tout moment dans Réglages → Abonnement → Confidentialité des pubs. Sur iPhone, l'app demande votre autorisation (App Tracking Transparency) avant toute publicité personnalisée ; en cas de refus, seules des publicités non personnalisées sont demandées. Les utilisateurs Premium ne voient aucune publicité. Voir la [politique de confidentialité de Google](https://policies.google.com/privacy).
 
 ## 3. Bases légales
 

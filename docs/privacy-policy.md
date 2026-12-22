@@ -6,7 +6,7 @@ base: privacy-policy
 
 # KotoQuest — Privacy Policy
 
-*Last updated: December 18, 2026*
+*Last updated: December 22, 2026*
 
 KotoQuest, formerly HabitQuest ("the app") is published by **Battiste Boungo** ("we"). This policy explains what data the app collects, why, and the choices you have. Contact: **batto060504@gmail.com**.
 
@@ -51,7 +51,7 @@ You can unlink a quest at any time (Settings → Health, or the quest's menu) an
 
 ## 2. Advertising and tracking
 
-The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. Rewarded ads are currently available on Android only. In the European Economic Area, the UK and Switzerland, the app shows Google's consent form (a certified consent management platform) before the first ad: ads are personalized only if you agree, otherwise only non-personalized ads are requested. You can change your choice at any time in Settings → Subscription → Ad privacy. If they come to iOS, the app will ask your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
+The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. On Android, in the European Economic Area, the UK and Switzerland, the app shows Google's consent form (a certified consent management platform) before the first ad: ads are personalized only if you agree, otherwise only non-personalized ads are requested. You can change your choice at any time in Settings → Subscription → Ad privacy. On iPhone, the app asks your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
 
 ## 3. Legal bases
 
