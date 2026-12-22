@@ -33,7 +33,7 @@ KotoQuest, formerly HabitQuest ("the app") is published by **Battiste Boungo** (
 | On kotoquest.com, only if you join the waitlist: your email address, the site language and your consent | Send you one e-mail when the apps are available | Supabase |
 | Your email address, username, language, the name of your first quest, and whether you completed one | The day after sign-up, if you have not completed a quest yet and cannot get phone notifications: one e-mail saying your first quest is waiting. Sent once, with no ads and no Premium offer; every such e-mail has a one-click unsubscribe link, and you can turn them off in Settings → E-mails | Supabase, Resend |
 | Purchase history and subscription status | Unlock Premium | RevenueCat, Apple / Google |
-| Advertising identifier (IDFA / Android advertising ID) — **only if you agree** (Google's consent form on Android in the European Economic Area, the UK and Switzerland; App Tracking Transparency on iOS) | Show ads to free users | Google AdMob |
+| Advertising identifier (IDFA / Android advertising ID) — **only if you agree** (Google's consent form in the European Economic Area, the UK and Switzerland; and App Tracking Transparency on iOS) | Show ads to free users | Google AdMob |
 
 When the app or the website hits an error, a technical report is sent to Sentry so we can fix it: the error and where it happened in the code, the app version, the device or browser model and the operating system. These reports contain no name, e-mail, habits or messages (personal data collection is turned off). We do not use third-party analytics SDKs (the activity events above stay on our own servers), and we do not sell your data.
 
@@ -51,7 +51,7 @@ You can unlink a quest at any time (Settings → Health, or the quest's menu) an
 
 ## 2. Advertising and tracking
 
-The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. On Android, in the European Economic Area, the UK and Switzerland, the app shows Google's consent form (a certified consent management platform) before the first ad: ads are personalized only if you agree, otherwise only non-personalized ads are requested. You can change your choice at any time in Settings → Subscription → Ad privacy. On iPhone, the app asks your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
+The app shows no banners and no imposed full-screen ads. Free users can choose to watch a rewarded ad served by Google AdMob, for example to earn a streak freeze: no ad plays unless you ask for one. In the European Economic Area, the UK and Switzerland, the app shows Google's consent form (a certified consent management platform) before the first ad: ads are personalized only if you agree, otherwise only non-personalized ads are requested. You can change your choice at any time in Settings → Subscription → Ad privacy. On iPhone, the app also asks your permission (App Tracking Transparency) before any personalized ad; if you decline, only non-personalized ads are requested. When an ad is requested, Google also processes your approximate location (deduced from the IP address), your interactions with ads and technical diagnostics. Premium users see no ads. See [Google's privacy policy](https://policies.google.com/privacy).
 
 ## 3. Legal bases
 
