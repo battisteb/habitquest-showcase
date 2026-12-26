@@ -68,6 +68,14 @@ body::before { content: ""; position: fixed; inset: 0 0 auto; height: env(safe-a
   .hero { min-height: 600px; background-position: 30% center; }
 }
 
+/* ---------- seasonal lines (dates in the page, shown by site-v2.js) ---------- */
+.season { background: var(--gold); border-bottom: 4px solid var(--ink); }
+.season[hidden], .season p[hidden] { display: none; }
+.season .wrap { display: flex; flex-direction: column; gap: 10px; padding-block: 14px; }
+.season p { margin: 0; display: flex; align-items: center; gap: 14px; font-size: 16px; line-height: 1.4; }
+.season .px { flex: none; font-size: 20px; line-height: 1.1; color: #ffffff; background: var(--ink); padding: 3px 10px; }
+@media (max-width: 640px) { .season p { flex-direction: column; align-items: flex-start; gap: 6px; } }
+
 /* ---------- trust strip ---------- */
 .trust { background: var(--ink); color: #d8dcf5; border-bottom: 4px solid #0d1433; }
 .trust ul { list-style: none; margin: 0 auto; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; padding-block: 18px; }
@@ -351,3 +359,15 @@ html[lang="ja"] .step h3, html[lang="ko"] .step h3, html[lang^="zh"] .step h3 { 
 .store img { height: 54px; width: auto; display: block; }
 .store img[src*="google-play"] { height: 70px; margin: -8px -7px; } /* the Google badge carries its own padding */
 .pass .right.launch .stores { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Hero: looping 3D scene (island, Koto, hero, Braise), still image underneath */
+
+.hero { min-height: 640px; align-items: center; background: #6cc0ee; }
+.hero .scene { position: absolute; z-index: 1; top: 50%; left: min(76%, 50% + 350px); width: max(2330px, 142vw); max-width: none; height: auto; aspect-ratio: 2800 / 860; transform: translate(-50%, -50%); image-rendering: auto; display: block; object-fit: cover; }
+.hero .card { max-width: 510px; }
+@media (max-width: 900px) {
+  .hero { min-height: 0; align-items: flex-end; padding-top: 330px; }
+  .hero .scene { top: 0; left: 50%; width: 1272px; transform: translateX(-50%); }
+  .hero .card { max-width: none; }
+}
+@media (prefers-reduced-motion: reduce) { .hero video.scene { display: none; } }

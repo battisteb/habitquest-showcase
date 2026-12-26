@@ -21,7 +21,7 @@
 <script src="assets/v2/site-v2.js" defer></script>
 <!-- seo:start -->
 <meta name="apple-itunes-app" content="app-id=6820433050">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"KotoQuest","alternateName":"HabitQuest","headline":"KotoQuest — Turn your habits into an RPG","description":"A pixel art habit tracker: complete daily quests, keep your streaks, level up your hero and challenge your friends. On iPhone and Android.","url":"https://kotoquest.com/","inLanguage":"en","operatingSystem":"iOS, Android, Web","applicationCategory":"LifestyleApplication","applicationSubCategory":"Habit tracker","image":"https://kotoquest.com/assets/og-image.png","installUrl":["https://apps.apple.com/app/id6820433050","https://play.google.com/store/apps/details?id=com.battiste.habitquest"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free, with an optional Premium subscription"},"publisher":{"@type":"Organization","name":"KotoQuest","url":"https://kotoquest.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is KotoQuest free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The whole game is free; Premium is an optional subscription that adds Koto, your AI coach, removes ads and adds extras. You can cancel it at any time in your App Store or Google Play settings."}},{"@type":"Question","name":"Which devices?","acceptedAnswer":{"@type":"Answer","text":"iPhone and Android phones, and any web browser. Your progress is saved to your account and follows you everywhere."}},{"@type":"Question","name":"Which languages?","acceptedAnswer":{"@type":"Answer","text":"English, French, German, Brazilian Portuguese, Japanese, Korean and Traditional Chinese (Taiwan)."}},{"@type":"Question","name":"What about my data?","acceptedAnswer":{"@type":"Answer","text":"Your habits are private. We use no analytics SDK and never sell your data. Read the Privacy Policy ."}},{"@type":"Question","name":"How does Koto, the AI coach, work?","acceptedAnswer":{"@type":"Answer","text":"With Premium, Koto reads your quests, their reasons, your mood and your notes to suggest tweaks (a pause, a mini version, new days, new quests). He changes nothing without your OK. To answer, this data is sent to our AI provider, Anthropic, only after you agree in the app, and it is not used to train its models. You can withdraw your agreement at any time."}},{"@type":"Question","name":"I need help","acceptedAnswer":{"@type":"Answer","text":"Write to us from Settings → Support in the app, or see the Support page ."}}]}]}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"MobileApplication","name":"KotoQuest","alternateName":"HabitQuest","headline":"KotoQuest — Turn your habits into an RPG","description":"A pixel art habit tracker: complete daily quests, keep your streaks, level up your hero and challenge your friends. On iPhone and Android.","url":"https://kotoquest.com/","inLanguage":"en","operatingSystem":"iOS, Android, Web","applicationCategory":"LifestyleApplication","applicationSubCategory":"Habit tracker","image":"https://kotoquest.com/assets/og-image.png","installUrl":["https://apps.apple.com/app/id6820433050","https://play.google.com/store/apps/details?id=com.battiste.habitquest"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD","description":"Free, with an optional Premium subscription"},"publisher":{"@type":"Organization","name":"KotoQuest","url":"https://kotoquest.com"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is KotoQuest free?","acceptedAnswer":{"@type":"Answer","text":"Yes. The game is free, with up to 5 active quests at a time. Premium is an optional subscription that gives you unlimited quests, adds Koto, your AI coach, removes ads and adds extras. You can cancel it at any time in your App Store or Google Play settings."}},{"@type":"Question","name":"Which devices?","acceptedAnswer":{"@type":"Answer","text":"iPhone and Android phones, and any web browser. Your progress is saved to your account and follows you everywhere."}},{"@type":"Question","name":"Which languages?","acceptedAnswer":{"@type":"Answer","text":"English, French, German, Brazilian Portuguese, Japanese, Korean and Traditional Chinese (Taiwan)."}},{"@type":"Question","name":"What about my data?","acceptedAnswer":{"@type":"Answer","text":"Your habits are private. We use no analytics SDK and never sell your data. Read the Privacy Policy ."}},{"@type":"Question","name":"How does Koto, the AI coach, work?","acceptedAnswer":{"@type":"Answer","text":"With Premium, Koto reads your quests, their reasons, your mood and your notes to suggest tweaks (a pause, a mini version, new days, new quests). He changes nothing without your OK. To answer, this data is sent to our AI provider, Anthropic, only after you agree in the app, and it is not used to train its models. You can withdraw your agreement at any time."}},{"@type":"Question","name":"I need help","acceptedAnswer":{"@type":"Answer","text":"Write to us from Settings → Support in the app, or see the Support page ."}}]}]}</script>
 <!-- seo:end -->
 </head>
 <body>
@@ -49,6 +49,7 @@
 
 <main id="top">
   <section class="hero">
+    <img class="scene" src="assets/v2/hero.webp" alt="" width="2800" height="860" fetchpriority="high"><video class="scene" src="assets/v2/hero.mp4" autoplay muted loop playsinline aria-hidden="true"></video>
     <div class="wrap inner">
       <div class="card">
         <h1>Your habit tracker.<br><span>Your adventure.</span></h1>
@@ -57,6 +58,13 @@
       </div>
     </div>
   </section>
+
+  <div class="season" id="season" hidden>
+    <div class="wrap">
+      <p data-from="2026-12-26" data-to="2027-01-10"><span class="px">NEW YEAR</span><span><b>−30% on your first year of Premium</b> in the iPhone and Android app, until January 10, if you have never subscribed.</span></p>
+      <p data-from="2026-12-26" data-to="2027-01-15"><span class="px">SPECIAL BOSS</span><span><b>The January Specter</b> haunts good resolutions until January 15. Beat it with your quests to win the Party Hat.</span></p>
+    </div>
+  </div>
 
   <div class="trust">
     <ul class="wrap">
@@ -119,11 +127,11 @@
   </div>
   <section class="world" id="voyage">
     <div class="wrap">
-      <p class="kicker">PIP’S VOYAGE</p>
+      <p class="kicker">KOTO’S VOYAGE</p>
       <h2>A world that opens up at your pace</h2>
       <div class="figs">
-        <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/island.jpg" alt="An island: the hero and Koto on the path of stages" width="520" height="1125" loading="lazy"></div><figcaption><b>12 islands per world</b><span>Each with its stages, its people and a chest.</span></figcaption></figure>
-        <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/chapter.jpg" alt="A page of the book: the hero and Koto at the top of an island, at sunset" width="520" height="1125" loading="lazy"></div><figcaption><b>The book of your voyage</b><span>One page for every island you reach.</span></figcaption></figure>
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/island.jpg" alt="An island: the hero and Koto on the path of stages" width="520" height="1125" loading="lazy"></div><figcaption><b>42 islands, 4 worlds</b><span>Each with its stages and a chest.</span></figcaption></figure>
+        <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/chapter.jpg" alt="Island cleared: the hero and Koto at the top of an island, at sunset" width="520" height="1125" loading="lazy"></div><figcaption><b>A story on every island</b><span>Koto writes a line in his log at every summit.</span></figcaption></figure>
         <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/bottle.jpg" alt="A message in a bottle" width="520" height="1125" loading="lazy"></div><figcaption><b>Messages in bottles</b><span>Notes that tell the story of the world.</span></figcaption></figure>
         <figure class="rv"><div class="phone tilt"><img class="shot" src="assets/v2/en/braise.jpg" alt="The hero, Koto and Braise, the little dragon, on their island" width="520" height="1125" loading="lazy"></div><figcaption><b>Braise grows with you</b><span>From egg to Legend, with your streak.</span><br><span class="prem">WITH PREMIUM</span></figcaption></figure>
       </div>
@@ -161,7 +169,7 @@
     <div class="wrap head">
       <p class="kicker">CREW</p>
       <h2>Bring your crew aboard</h2>
-      <p>Alone you move forward. Together you reach the end of the world.</p>
+      <p>Alone you move forward. Together you reach the end of the world.<br>From your first quest, start a challenge for two: 14 quests in 7 days, together.</p>
     </div>
     <div class="scene">
       <img src="assets/v2/crew.png" alt="Four heroes on the deck of the ship">
@@ -205,6 +213,7 @@
       <div class="deal">
         <div class="loot">
           <div class="item r-ai"><i>AI</i><div><b>Koto, your AI coach<span class="new">NEW</span></b><span>He reads your week, spots what’s stuck and suggests a tweak in one tap. You decide.</span></div></div>
+          <div class="item r-rare"><i>∞</i><div><b>Unlimited quests</b><span>The free game includes 5 active quests at a time.</span></div></div>
           <div class="item r-leg"><i>B</i><div><b>Braise</b><span>The dragon that grows with your streak, from egg to Legend.</span></div></div>
           <div class="item r-epic"><i>★</i><div><b>Item of the month</b><span>An exclusive cosmetic every month.</span></div></div>
           <div class="item r-rare"><i>♛</i><div><b>Full catalog</b><span>Hats, outfits, items, backdrops and themes, exclusives included.</span></div></div>
@@ -223,7 +232,7 @@
           <p class="pricenote">Prices in US dollars: the store shows the price of your country.</p>
         </div>
       </div>
-      <p class="free">Habits, tasks, streaks, the Voyage, bosses and friends stay free, forever.</p>
+      <p class="free">Free forever: up to 5 active quests, tasks, streaks, the Voyage, bosses and friends.</p>
     </div>
   </section>
 
@@ -237,7 +246,7 @@
         </div>
         <div class="body">
           <div class="left">
-            <div class="meta"><span>BOARDING PASS</span><span>HABITQUEST · WORLD I</span></div>
+            <div class="meta"><span>BOARDING PASS</span><span>KOTOQUEST · WORLD I</span></div>
             <div class="legs">
               <div><small>FROM</small><b>WEB</b></div>
               <svg width="70" height="18" viewBox="0 0 40 10" aria-hidden="true"><path d="M0 4h4v2H0zM8 4h4v2H8zM16 4h4v2h-4zM24 4h4v2h-4zM32 2h2v6h-2zM34 3h2v4h-2zM36 4h2v2h-2z" fill="#14142a"></path></svg>
@@ -258,7 +267,7 @@
   <section class="faq" id="faq">
     <div class="wrap">
       <h2>Questions</h2>
-      <details><summary>Is KotoQuest free?</summary><p>Yes. The whole game is free; Premium is an optional subscription that adds Koto, your AI coach, removes ads and adds extras. You can cancel it at any time in your App Store or Google Play settings.</p></details>
+      <details><summary>Is KotoQuest free?</summary><p>Yes. The game is free, with up to 5 active quests at a time. Premium is an optional subscription that gives you unlimited quests, adds Koto, your AI coach, removes ads and adds extras. You can cancel it at any time in your App Store or Google Play settings.</p></details>
       <details><summary>Which devices?</summary><p>iPhone and Android phones, and any web browser. Your progress is saved to your account and follows you everywhere.</p></details>
       <details><summary>Which languages?</summary><p>English, French, German, Brazilian Portuguese, Japanese, Korean and Traditional Chinese (Taiwan).</p></details>
       <details><summary>What about my data?</summary><p>Your habits are private. We use no analytics SDK and never sell your data. Read the <a href="privacy-policy">Privacy Policy</a>.</p></details>
@@ -272,9 +281,9 @@
   <div class="wrap">
     <img src="assets/v2/pip.png" alt="">
     <a href="#faq">Questions</a><a href="support">Support</a><a href="privacy-policy">Privacy Policy</a><a href="terms">Terms of Use</a><a href="mailto:habitquest.application@gmail.com">Contact</a>
-    <a href="https://www.instagram.com/habitquest.application/">Instagram</a>
-    <a href="https://www.tiktok.com/@habitquest.en">TikTok</a>
-    <a href="https://www.youtube.com/@habitquest.en.application">YouTube</a>
+    <a href="https://www.instagram.com/kotoquest.en/">Instagram</a>
+    <a href="https://www.tiktok.com/@kotoquest.en">TikTok</a>
+    <a href="https://www.youtube.com/@kotoquestapp">YouTube</a>
     <span>© 2026 KotoQuest. Made with ⚔️ and pixel art.</span>
   </div>
 </footer>

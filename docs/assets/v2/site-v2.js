@@ -1,7 +1,17 @@
-// HabitQuest public site, home page v2: the motion layer. Every text comes from the page
+// KotoQuest public site, home page v2: the motion layer. Every text comes from the page
 // (data attributes), so one script serves the five languages; nothing moves under reduced motion.
 (function () {
   let still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  // 0. Seasonal lines (New Year offer, special boss): shown between their dates only, reader's local time.
+  let season = document.getElementById('season');
+  if (season) {
+    let now = new Date();
+    [].slice.call(season.querySelectorAll('[data-from]')).forEach(function (el) {
+      el.hidden = now < new Date(el.dataset.from + 'T00:00:00') || now > new Date(el.dataset.to + 'T23:59:59');
+      if (!el.hidden) season.hidden = false;
+    });
+  }
 
   // 1. Scroll = voyage: the ship on the top route follows the page.
   let ship = document.getElementById('ship'), wake = document.getElementById('wake');
